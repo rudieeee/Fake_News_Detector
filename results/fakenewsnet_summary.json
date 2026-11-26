@@ -1,0 +1,22 @@
+{
+  "rows": 21325,
+  "fake": 5164,
+  "real": 16161,
+  "top_domains": {
+    "people.com": 1633,
+    "www.dailymail.co.uk": 918,
+    "www.usmagazine.com": 659,
+    "www.etonline.com": 632,
+    "www.longroom.com": 549,
+    "hollywoodlife.com": 477,
+    "www.hollywoodreporter.com": 306,
+    "www.usatoday.com": 300,
+    "en.wikipedia.org": 284,
+    "variety.com": 279,
+    "ew.com": 242,
+    "www.msn.com": 188,
+    "www.billboard.com": 187,
+    "www.elle.com": 185,
+    "radaronline.com": 185
+  }
+}

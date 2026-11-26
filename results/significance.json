@@ -1,0 +1,79 @@
+{
+  "best_baseline": "LinearSVM (TF-IDF + style, concat)",
+  "proposed": "LASE-FND (full: word+char+NB+style)",
+  "proposed_macro_f1_95ci": [
+    0.9727,
+    0.9788
+  ],
+  "baseline_macro_f1_95ci": [
+    0.9719,
+    0.9785
+  ],
+  "mcnemar_vs_best_baseline": {
+    "a_right_b_wrong": 99,
+    "a_wrong_b_right": 94,
+    "chi2": 0.083,
+    "p_value": 0.773
+  },
+  "mcnemar_vs_all_baselines": {
+    "MultinomialNB (TF-IDF)": {
+      "a_right_b_wrong": 1021,
+      "a_wrong_b_right": 103,
+      "chi2": 748.122,
+      "p_value": 1.03e-164
+    },
+    "LogReg (TF-IDF)": {
+      "a_right_b_wrong": 294,
+      "a_wrong_b_right": 57,
+      "chi2": 158.678,
+      "p_value": 2.2e-36
+    },
+    "LinearSVM (TF-IDF)": {
+      "a_right_b_wrong": 287,
+      "a_wrong_b_right": 60,
+      "chi2": 147.193,
+      "p_value": 7.12e-34
+    },
+    "PassiveAggressive (TF-IDF)": {
+      "a_right_b_wrong": 275,
+      "a_wrong_b_right": 73,
+      "chi2": 116.095,
+      "p_value": 4.53e-27
+    },
+    "RandomForest (style only)": {
+      "a_right_b_wrong": 329,
+      "a_wrong_b_right": 67,
+      "chi2": 172.023,
+      "p_value": 2.68e-39
+    },
+    "HGB (style only)": {
+      "a_right_b_wrong": 297,
+      "a_wrong_b_right": 68,
+      "chi2": 142.422,
+      "p_value": 7.86e-33
+    },
+    "LinearSVM (TF-IDF + style, concat)": {
+      "a_right_b_wrong": 99,
+      "a_wrong_b_right": 94,
+      "chi2": 0.083,
+      "p_value": 0.773
+    }
+  },
+  "validation_metrics_proposed": {
+    "accuracy": 0.9756,
+    "precision_fake": 0.9732,
+    "recall_fake": 0.9723,
+    "f1_fake": 0.9728,
+    "macro_f1": 0.9753,
+    "balanced_acc": 0.9753,
+    "mcc": 0.9507,
+    "roc_auc": 0.9973,
+    "pr_auc": 0.9969
+  },
+  "meta_learner_weights": {
+    "lr_word": 7.4,
+    "svm_char": 1.894,
+    "cnb_word": -2.03,
+    "hgb_style": 3.84
+  }
+}

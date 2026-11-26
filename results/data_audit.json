@@ -1,0 +1,102 @@
+{
+  "rows": 72134,
+  "class_counts": {
+    "fake": 37106,
+    "real": 35028
+  },
+  "empty_text_rows": 783,
+  "missing_title_rows": 558,
+  "duplicate_text_rows": 9415,
+  "duplicate_title_text_rows": 8456,
+  "texts_with_conflicting_labels": 1,
+  "label_inversion_evidence": {
+    "pct_reuters_in_label1(original)": 0.04,
+    "pct_reuters_in_label0(original)": 60.71,
+    "conclusion": "Documentation says 0=fake/1=real, but Reuters wire copy sits in label 0 -> label 1 is fake."
+  },
+  "source_signatures_pct": {
+    "(Reuters) dateline in text": {
+      "fake": 0.04,
+      "real": 60.71
+    },
+    "'Featured image' credit in text": {
+      "fake": 20.0,
+      "real": 0.0
+    },
+    "Getty Images credit in text": {
+      "fake": 10.9,
+      "real": 0.01
+    },
+    "URL in text": {
+      "fake": 12.18,
+      "real": 0.03
+    },
+    "pic.twitter.com in text": {
+      "fake": 10.79,
+      "real": 0.02
+    },
+    "'- The New York Times' title suffix": {
+      "fake": 0.0,
+      "real": 17.77
+    },
+    "'[VIDEO]' tag in title": {
+      "fake": 13.99,
+      "real": 0.0
+    }
+  },
+  "after_cleaning": {
+    "rows": 62272,
+    "fake": 27928,
+    "real": 34344,
+    "removed_rows": 9862
+  },
+  "title_suffixes_removed": [
+    "'s politics blog",
+    "agencies",
+    "alternative",
+    "america's finest news source",
+    "american lookout",
+    "available now",
+    "breitbart",
+    "clickhole",
+    "collective evolution",
+    "conservative",
+    "conservative daily post",
+    "daily wire",
+    "endingfed news network",
+    "gomerblog",
+    "ich",
+    "katehon think tank. geopolitics & tradition",
+    "magafeed",
+    "morning news usa",
+    "motivate3.com",
+    "new century times",
+    "new earth media",
+    "new eastern outlook",
+    "nytimes.com",
+    "offguardian",
+    "poll",
+    "realclearpolitics",
+    "redflag news",
+    "report",
+    "reuters/ipsos poll",
+    "ria",
+    "rt",
+    "rt arabic",
+    "russia & india report",
+    "russia news now",
+    "source",
+    "sources",
+    "survival",
+    "the federalist papers",
+    "the knowledge you crave",
+    "the new york times",
+    "the vineyard of the saker",
+    "truthfeed",
+    "twitchy.com",
+    "tyler durden",
+    "usapoliticsnow",
+    "wikileaks",
+    "\u043d\u043e\u0432\u043e\u0435 \u0432\u043e\u0441\u0442\u043e\u0447\u043d\u043e\u0435 \u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435"
+  ]
+}

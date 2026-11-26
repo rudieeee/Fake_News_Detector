@@ -1,0 +1,246 @@
+{
+  "top_fake_terms": [
+    [
+      "via",
+      26.785
+    ],
+    [
+      "video",
+      25.989
+    ],
+    [
+      "breaking",
+      14.247
+    ],
+    [
+      "2016",
+      13.239
+    ],
+    [
+      "the us",
+      12.723
+    ],
+    [
+      "october",
+      11.844
+    ],
+    [
+      "hillary",
+      11.186
+    ],
+    [
+      "just",
+      10.381
+    ],
+    [
+      "us",
+      10.275
+    ],
+    [
+      "this",
+      9.762
+    ],
+    [
+      "watch",
+      9.608
+    ],
+    [
+      "november",
+      9.532
+    ],
+    [
+      "november 2016",
+      8.326
+    ],
+    [
+      "anti",
+      7.833
+    ],
+    [
+      "source",
+      7.588
+    ],
+    [
+      "below",
+      7.243
+    ],
+    [
+      "obama",
+      7.132
+    ],
+    [
+      "year old",
+      6.68
+    ],
+    [
+      "on october",
+      6.555
+    ],
+    [
+      "however",
+      6.519
+    ],
+    [
+      "un",
+      6.366
+    ],
+    [
+      "is",
+      6.292
+    ],
+    [
+      "for entire",
+      6.263
+    ],
+    [
+      "entire story",
+      6.119
+    ],
+    [
+      "wow",
+      6.057
+    ]
+  ],
+  "top_real_terms": [
+    [
+      "said",
+      -22.63
+    ],
+    [
+      "president donald",
+      -19.414
+    ],
+    [
+      "said on",
+      -15.927
+    ],
+    [
+      "on thursday",
+      -9.497
+    ],
+    [
+      "on wednesday",
+      -9.484
+    ],
+    [
+      "milo",
+      -9.324
+    ],
+    [
+      "on friday",
+      -9.243
+    ],
+    [
+      "on monday",
+      -9.229
+    ],
+    [
+      "said in",
+      -9.15
+    ],
+    [
+      "thursday",
+      -8.941
+    ],
+    [
+      "on tuesday",
+      -8.753
+    ],
+    [
+      "friday",
+      -8.498
+    ],
+    [
+      "its",
+      -8.372
+    ],
+    [
+      "president",
+      -7.803
+    ],
+    [
+      "ms",
+      -7.783
+    ],
+    [
+      "wednesday",
+      -7.757
+    ],
+    [
+      "tuesday",
+      -7.717
+    ],
+    [
+      "said the",
+      -7.475
+    ],
+    [
+      "percent",
+      -6.821
+    ],
+    [
+      "mr",
+      -6.719
+    ],
+    [
+      "sunday",
+      -6.62
+    ],
+    [
+      "factbox",
+      -6.58
+    ],
+    [
+      "he said",
+      -6.57
+    ],
+    [
+      "monday",
+      -6.531
+    ],
+    [
+      "in statement",
+      -6.444
+    ]
+  ],
+  "style_importance": {
+    "title_caps_char_ratio": 0.0764,
+    "body_quote_per100": 0.0159,
+    "body_avg_sent_len": 0.0118,
+    "body_attribution_ratio": 0.0086,
+    "title_body_overlap": 0.0057,
+    "body_clickbait_ratio": 0.0038,
+    "title_n_words": 0.0037,
+    "body_caps_word_ratio": 0.0031,
+    "body_question_per100": 0.0027,
+    "body_first_person_ratio": 0.0017,
+    "body_log_chars": 0.0015,
+    "body_digit_ratio": 0.0011,
+    "body_exclaim_per100": 0.0011,
+    "body_log_words": 0.0009,
+    "body_flesch": 0.0007,
+    "title_has_bracket": 0.0007,
+    "body_swear_ratio": 0.0005,
+    "title_exclaim": 0.0004,
+    "body_long_word_ratio": 0.0003,
+    "body_ttr": 0.0003,
+    "title_clickbait_ratio": 0.0003,
+    "title_caps_word_ratio": 0.0003,
+    "title_vader_compound": 0.0003,
+    "body_second_person_ratio": 0.0003,
+    "body_vader_compound": 0.0002,
+    "body_avg_word_len": 0.0002,
+    "body_vader_pos": 0.0002,
+    "body_superlative_ratio": 0.0001,
+    "body_vader_neg": 0.0001,
+    "body_hedge_ratio": 0.0001,
+    "title_question": 0.0,
+    "title_has_number": 0.0
+  },
+  "meta_learner_weights": {
+    "lr_word": 7.4,
+    "svm_char": 1.894,
+    "cnb_word": -2.03,
+    "hgb_style": 3.84
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "in_domain": {
+    "MultinomialNB (TF-IDF)": {
+      "accuracy": 0.8345,
+      "precision_fake": 0.8048,
+      "recall_fake": 0.8329,
+      "f1_fake": 0.8186,
+      "macro_f1": 0.8332,
+      "balanced_acc": 0.8343,
+      "mcc": 0.6668,
+      "roc_auc": 0.9251,
+      "pr_auc": 0.9118
+    },
+    "LogReg (TF-IDF)": {
+      "accuracy": 0.8641,
+      "precision_fake": 0.8503,
+      "recall_fake": 0.846,
+      "f1_fake": 0.8482,
+      "macro_f1": 0.8626,
+      "balanced_acc": 0.8625,
+      "mcc": 0.7253,
+      "roc_auc": 0.9384,
+      "pr_auc": 0.9286
+    },
+    "LinearSVM (TF-IDF)": {
+      "accuracy": 0.856,
+      "precision_fake": 0.8515,
+      "recall_fake": 0.8224,
+      "f1_fake": 0.8367,
+      "macro_f1": 0.854,
+      "balanced_acc": 0.8529,
+      "mcc": 0.7083,
+      "roc_auc": 0.939,
+      "pr_auc": 0.9288
+    },
+    "PassiveAggressive (TF-IDF)": {
+      "accuracy": 0.8413,
+      "precision_fake": 0.8251,
+      "recall_fake": 0.82,
+      "f1_fake": 0.8226,
+      "macro_f1": 0.8395,
+      "balanced_acc": 0.8394,
+      "mcc": 0.6791,
+      "roc_auc": 0.9223,
+      "pr_auc": 0.914
+    },
+    "HGB (style only)": {
+      "accuracy": 0.8479,
+      "precision_fake": 0.8745,
+      "recall_fake": 0.7715,
+      "f1_fake": 0.8198,
+      "macro_f1": 0.8441,
+      "balanced_acc": 0.8407,
+      "mcc": 0.6931,
+      "roc_auc": 0.9272,
+      "pr_auc": 0.928
+    },
+    "LinearSVM (TF-IDF + style, concat)": {
+      "accuracy": 0.9258,
+      "precision_fake": 0.9303,
+      "recall_fake": 0.9021,
+      "f1_fake": 0.916,
+      "macro_f1": 0.9248,
+      "balanced_acc": 0.9236,
+      "mcc": 0.8499,
+      "roc_auc": 0.9779,
+      "pr_auc": 0.9765
+    },
+    "LASE-FND (headline variant)": {
+      "accuracy": 0.9231,
+      "precision_fake": 0.9228,
+      "recall_fake": 0.9043,
+      "f1_fake": 0.9134,
+      "macro_f1": 0.9222,
+      "balanced_acc": 0.9214,
+      "mcc": 0.8445,
+      "roc_auc": 0.9781,
+      "pr_auc": 0.9759
+    }
+  },
+  "out_of_domain": {
+    "MultinomialNB (TF-IDF)": {
+      "accuracy": 0.425,
+      "precision_fake": 0.2505,
+      "recall_fake": 0.6898,
+      "f1_fake": 0.3675,
+      "macro_f1": 0.4202,
+      "balanced_acc": 0.5151,
+      "mcc": 0.0274,
+      "roc_auc": 0.51,
+      "pr_auc": 0.2414
+    },
+    "LogReg (TF-IDF)": {
+      "accuracy": 0.508,
+      "precision_fake": 0.2513,
+      "recall_fake": 0.5213,
+      "f1_fake": 0.3391,
+      "macro_f1": 0.4737,
+      "balanced_acc": 0.5126,
+      "mcc": 0.0215,
+      "roc_auc": 0.5169,
+      "pr_auc": 0.2462
+    },
+    "LinearSVM (TF-IDF)": {
+      "accuracy": 0.5132,
+      "precision_fake": 0.2505,
+      "recall_fake": 0.5074,
+      "f1_fake": 0.3354,
+      "macro_f1": 0.4757,
+      "balanced_acc": 0.5112,
+      "mcc": 0.0192,
+      "roc_auc": 0.5128,
+      "pr_auc": 0.2443
+    },
+    "PassiveAggressive (TF-IDF)": {
+      "accuracy": 0.5414,
+      "precision_fake": 0.2548,
+      "recall_fake": 0.4644,
+      "f1_fake": 0.3291,
+      "macro_f1": 0.4904,
+      "balanced_acc": 0.5152,
+      "mcc": 0.0262,
+      "roc_auc": 0.5186,
+      "pr_auc": 0.2499
+    },
+    "HGB (style only)": {
+      "accuracy": 0.5782,
+      "precision_fake": 0.2675,
+      "recall_fake": 0.4266,
+      "f1_fake": 0.3288,
+      "macro_f1": 0.5107,
+      "balanced_acc": 0.5267,
+      "mcc": 0.0469,
+      "roc_auc": 0.5379,
+      "pr_auc": 0.2819
+    },
+    "LinearSVM (TF-IDF + style, concat)": {
+      "accuracy": 0.6058,
+      "precision_fake": 0.3094,
+      "recall_fake": 0.5095,
+      "f1_fake": 0.385,
+      "macro_f1": 0.5475,
+      "balanced_acc": 0.573,
+      "mcc": 0.1278,
+      "roc_auc": 0.6004,
+      "pr_auc": 0.3331
+    },
+    "LASE-FND (headline variant)": {
+      "accuracy": 0.5831,
+      "precision_fake": 0.3004,
+      "recall_fake": 0.5432,
+      "f1_fake": 0.3869,
+      "macro_f1": 0.5355,
+      "balanced_acc": 0.5695,
+      "mcc": 0.12,
+      "roc_auc": 0.5956,
+      "pr_auc": 0.3314
+    }
+  },
+  "out_of_domain_politics": {
+    "MultinomialNB (TF-IDF)": {
+      "accuracy": 0.5342,
+      "precision_fake": 0.4138,
+      "recall_fake": 0.7074,
+      "f1_fake": 0.5222,
+      "macro_f1": 0.5339,
+      "balanced_acc": 0.5722,
+      "mcc": 0.1424,
+      "roc_auc": 0.6089,
+      "pr_auc": 0.4668
+    },
+    "LogReg (TF-IDF)": {
+      "accuracy": 0.602,
+      "precision_fake": 0.4545,
+      "recall_fake": 0.5311,
+      "f1_fake": 0.4898,
+      "macro_f1": 0.5818,
+      "balanced_acc": 0.5865,
+      "mcc": 0.1682,
+      "roc_auc": 0.616,
+      "pr_auc": 0.5139
+    },
+    "LinearSVM (TF-IDF)": {
+      "accuracy": 0.6013,
+      "precision_fake": 0.4534,
+      "recall_fake": 0.5271,
+      "f1_fake": 0.4875,
+      "macro_f1": 0.5806,
+      "balanced_acc": 0.585,
+      "mcc": 0.1655,
+      "roc_auc": 0.617,
+      "pr_auc": 0.516
+    },
+    "PassiveAggressive (TF-IDF)": {
+      "accuracy": 0.6186,
+      "precision_fake": 0.4728,
+      "recall_fake": 0.523,
+      "f1_fake": 0.4967,
+      "macro_f1": 0.5948,
+      "balanced_acc": 0.5977,
+      "mcc": 0.1915,
+      "roc_auc": 0.6233,
+      "pr_auc": 0.5224
+    },
+    "HGB (style only)": {
+      "accuracy": 0.5977,
+      "precision_fake": 0.4447,
+      "recall_fake": 0.4749,
+      "f1_fake": 0.4593,
+      "macro_f1": 0.5695,
+      "balanced_acc": 0.5708,
+      "mcc": 0.1397,
+      "roc_auc": 0.6045,
+      "pr_auc": 0.515
+    },
+    "LinearSVM (TF-IDF + style, concat)": {
+      "accuracy": 0.659,
+      "precision_fake": 0.5265,
+      "recall_fake": 0.517,
+      "f1_fake": 0.5217,
+      "macro_f1": 0.6284,
+      "balanced_acc": 0.6279,
+      "mcc": 0.2568,
+      "roc_auc": 0.6681,
+      "pr_auc": 0.6096
+    },
+    "LASE-FND (headline variant)": {
+      "accuracy": 0.659,
+      "precision_fake": 0.5259,
+      "recall_fake": 0.5291,
+      "f1_fake": 0.5275,
+      "macro_f1": 0.6303,
+      "balanced_acc": 0.6305,
+      "mcc": 0.2607,
+      "roc_auc": 0.6673,
+      "pr_auc": 0.6221
+    }
+  },
+  "politics_subset_rows": 1387,
+  "politics_regex": "\\b(?:trump|obama|clinton|hillary|biden|sanders|president|senate|senator|congress|election|vote|voter|democrat|republican|gop|white house|governor|campaign|immigra|tax|healthcare|obamacare|supreme court|fbi|cia|russia|isis|muslim|refugee|gun|police|government|politic|pence|mccain|pelosi|ryan)",
+  "fnn_rows": 21325,
+  "fnn_fake_ratio": 0.2422
+}

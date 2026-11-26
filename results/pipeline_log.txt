@@ -1,0 +1,80 @@
+[data] WELFake_Dataset.csv already present
+[data] FakeNewsNet.csv already present
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/data_audit.json
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/models/title_suffixes.json
+  clean_train            rows= 43590  fake=0.448  style feats 23s
+  clean_val              rows=  9341  fake=0.448  style feats 6s
+  clean_test             rows=  9341  fake=0.448  style feats 6s
+  dedup_train            rows= 43638  fake=0.449  style feats 23s
+  dedup_val              rows=  9351  fake=0.449  style feats 7s
+  dedup_test             rows=  9352  fake=0.449  style feats 6s
+  raw_train              rows= 49945  fake=0.509  style feats 26s
+  raw_val                rows= 10703  fake=0.509  style feats 8s
+  raw_test               rows= 10703  fake=0.509  style feats 8s
+  fnn_test               rows= 21325  fake=0.242  style feats 0s
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/fakenewsnet_summary.json
+[features] fitting hybrid feature builder on train ...
+  X shape (43590, 250032), blocks {'word': (0, 200000), 'char': (200000, 250000), 'style': (250000, 250032)}
+[baselines] (test set)
+  MultinomialNB (TF-IDF)                   acc=0.8777 macroF1=0.8770 AUC=0.9469 (0.1s)
+  LogReg (TF-IDF)                          acc=0.9506 macroF1=0.9502 AUC=0.9895 (2.4s)
+  LinearSVM (TF-IDF)                       acc=0.9517 macroF1=0.9513 AUC=0.9902 (0.7s)
+  PassiveAggressive (TF-IDF)               acc=0.9544 macroF1=0.9539 AUC=0.9911 (1.1s)
+  RandomForest (style only)                acc=0.9480 macroF1=0.9474 AUC=0.9882 (3.3s)
+  HGB (style only)                         acc=0.9515 macroF1=0.9510 AUC=0.9900 (1.8s)
+  LinearSVM (TF-IDF + style, concat)       acc=0.9755 macroF1=0.9752 AUC=0.9968 (16.6s)
+[ablation] LASE-FND variants (test set)
+  LASE-FND (full: word+char+NB+style)      acc=0.9760 macroF1=0.9758 AUC=0.9972 (20.2s)
+    - without style learner                acc=0.9681 macroF1=0.9678 AUC=0.9954 (13.5s)
+    - without headline-char learner        acc=0.9716 macroF1=0.9714 AUC=0.9960 (18.6s)
+    - without NB learner                   acc=0.9744 macroF1=0.9741 AUC=0.9971 (19.8s)
+    - content only (word LR + style)       acc=0.9707 macroF1=0.9704 AUC=0.9960 (18.4s)
+                                     accuracy  macro_f1  f1_fake  precision_fake  recall_fake     mcc  roc_auc  train_seconds
+MultinomialNB (TF-IDF)                 0.8777    0.8770   0.8671          0.8460       0.8892  0.7548   0.9469            0.1
+LogReg (TF-IDF)                        0.9506    0.9502   0.9453          0.9392       0.9515  0.9004   0.9895            2.4
+LinearSVM (TF-IDF)                     0.9517    0.9513   0.9466          0.9396       0.9537  0.9026   0.9902            0.7
+PassiveAggressive (TF-IDF)             0.9544    0.9539   0.9493          0.9466       0.9520  0.9079   0.9911            1.1
+RandomForest (style only)              0.9480    0.9474   0.9419          0.9430       0.9408  0.8948   0.9882            3.3
+HGB (style only)                       0.9515    0.9510   0.9459          0.9462       0.9456  0.9020   0.9900            1.8
+LinearSVM (TF-IDF + style, concat)     0.9755    0.9752   0.9726          0.9762       0.9690  0.9504   0.9968           16.6
+LASE-FND (full: word+char+NB+style)    0.9760    0.9758   0.9733          0.9712       0.9754  0.9516   0.9972           20.2
+  - without style learner              0.9681    0.9678   0.9645          0.9624       0.9666  0.9355   0.9954           13.5
+  - without headline-char learner      0.9716    0.9714   0.9685          0.9638       0.9733  0.9427   0.9960           18.6
+  - without NB learner                 0.9744    0.9741   0.9715          0.9696       0.9735  0.9483   0.9971           19.8
+  - content only (word LR + style)     0.9707    0.9704   0.9675          0.9627       0.9723  0.9408   0.9960           18.4
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/significance.json
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/models/lase_fnd.joblib
+  naive split: 17.2% of test bodies also appear in train
+  A. Naive (raw, random split)                               acc=0.9754 macroF1=0.9754
+  B. De-duplicated, signatures kept                          acc=0.9718 macroF1=0.9715
+  B*. Shortcut probe: model B on signature-stripped test     acc=0.9401 macroF1=0.9397
+  C. Ours: de-duplicated + signatures stripped               acc=0.9506 macroF1=0.9502
+  Signature-only classifier                                  acc=0.9198
+  OOD FakeNewsNet | headline model trained WITH signatures   macroF1=0.3443 AUC=0.4782
+  OOD FakeNewsNet | headline model trained on CLEAN data     macroF1=0.4688 AUC=0.5090
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/leakage_study.json
+  FakeNewsNet rows=21325  political-keyword subset=1387 (fake=0.36)
+  MultinomialNB (TF-IDF)                 in-domain macroF1=0.8332 | FNN AUC=0.5100 | FNN-politics AUC=0.6089 macroF1=0.5339
+  LogReg (TF-IDF)                        in-domain macroF1=0.8626 | FNN AUC=0.5169 | FNN-politics AUC=0.6160 macroF1=0.5818
+  LinearSVM (TF-IDF)                     in-domain macroF1=0.8540 | FNN AUC=0.5128 | FNN-politics AUC=0.6170 macroF1=0.5806
+  PassiveAggressive (TF-IDF)             in-domain macroF1=0.8395 | FNN AUC=0.5186 | FNN-politics AUC=0.6233 macroF1=0.5948
+  HGB (style only)                       in-domain macroF1=0.8441 | FNN AUC=0.5379 | FNN-politics AUC=0.6045 macroF1=0.5695
+  LinearSVM (TF-IDF + style, concat)     in-domain macroF1=0.9248 | FNN AUC=0.6004 | FNN-politics AUC=0.6681 macroF1=0.6284
+  LASE-FND (headline variant)            in-domain macroF1=0.9222 | FNN AUC=0.5956 | FNN-politics AUC=0.6673 macroF1=0.6303
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/cross_domain.json
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/explanations.json
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/example_explanation.json
+  fold 1: LogReg=0.9522  PassiveAggressive=0.9571  HGB=0.9483  LinearSVM=0.9792  LASE-FND=0.9794
+  fold 2: LogReg=0.9530  PassiveAggressive=0.9577  HGB=0.9515  LinearSVM=0.9765  LASE-FND=0.9764
+  fold 3: LogReg=0.9558  PassiveAggressive=0.9614  HGB=0.9468  LinearSVM=0.9774  LASE-FND=0.9793
+  fold 4: LogReg=0.9509  PassiveAggressive=0.9560  HGB=0.9457  LinearSVM=0.9733  LASE-FND=0.9755
+  fold 5: LogReg=0.9538  PassiveAggressive=0.9567  HGB=0.9469  LinearSVM=0.9791  LASE-FND=0.9785
+                                           accuracy         macro_f1          roc_auc              mcc
+LogReg (TF-IDF)                     0.9536 ± 0.0018  0.9531 ± 0.0018  0.9907 ± 0.0008  0.9063 ± 0.0037
+PassiveAggressive (TF-IDF)          0.9582 ± 0.0020  0.9578 ± 0.0021  0.9922 ± 0.0006  0.9155 ± 0.0042
+HGB (style only)                    0.9484 ± 0.0022  0.9478 ± 0.0022  0.9897 ± 0.0005  0.8957 ± 0.0045
+LinearSVM (TF-IDF + style, concat)  0.9773 ± 0.0024  0.9771 ± 0.0024  0.9971 ± 0.0003  0.9542 ± 0.0048
+LASE-FND                            0.9780 ± 0.0018  0.9778 ± 0.0018  0.9975 ± 0.0003  0.9556 ± 0.0036
+[saved] /Users/rudrayadav/Developer/Fake_News_Detector/results/cross_validation.json
+Done. Launch the demo with:  .venv/bin/python -m streamlit run app.py
+PIPELINE_DONE

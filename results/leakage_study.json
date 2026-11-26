@@ -1,0 +1,84 @@
+{
+  "naive_split_test_items_also_in_train_pct": 17.22,
+  "results": {
+    "A. Naive (raw, random split)": {
+      "accuracy": 0.9754,
+      "precision_fake": 0.9667,
+      "recall_fake": 0.9857,
+      "f1_fake": 0.9761,
+      "macro_f1": 0.9754,
+      "balanced_acc": 0.9752,
+      "mcc": 0.951,
+      "roc_auc": 0.9969,
+      "pr_auc": 0.9967
+    },
+    "B. De-duplicated, signatures kept": {
+      "accuracy": 0.9718,
+      "precision_fake": 0.9683,
+      "recall_fake": 0.9688,
+      "f1_fake": 0.9686,
+      "macro_f1": 0.9715,
+      "balanced_acc": 0.9715,
+      "mcc": 0.943,
+      "roc_auc": 0.9965,
+      "pr_auc": 0.9958
+    },
+    "B*. Shortcut probe: model B on signature-stripped test": {
+      "accuracy": 0.9401,
+      "precision_fake": 0.9161,
+      "recall_fake": 0.954,
+      "f1_fake": 0.9347,
+      "macro_f1": 0.9397,
+      "balanced_acc": 0.9414,
+      "mcc": 0.8801,
+      "roc_auc": 0.987,
+      "pr_auc": 0.9842
+    },
+    "C. Ours: de-duplicated + signatures stripped": {
+      "accuracy": 0.9506,
+      "precision_fake": 0.9392,
+      "recall_fake": 0.9515,
+      "f1_fake": 0.9453,
+      "macro_f1": 0.9502,
+      "balanced_acc": 0.9507,
+      "mcc": 0.9004,
+      "roc_auc": 0.9895,
+      "pr_auc": 0.9868
+    },
+    "Signature-only classifier (10 regex flags, no content)": {
+      "accuracy": 0.9198,
+      "precision_fake": 0.8485,
+      "recall_fake": 1.0,
+      "f1_fake": 0.918,
+      "macro_f1": 0.9198,
+      "balanced_acc": 0.9272,
+      "mcc": 0.8514,
+      "roc_auc": 0.9563,
+      "pr_auc": 0.9119
+    }
+  },
+  "out_of_domain_fakenewsnet": {
+    "headline model trained WITH signatures": {
+      "accuracy": 0.345,
+      "precision_fake": 0.2396,
+      "recall_fake": 0.7841,
+      "f1_fake": 0.367,
+      "macro_f1": 0.3443,
+      "balanced_acc": 0.4944,
+      "mcc": -0.0118,
+      "roc_auc": 0.4782,
+      "pr_auc": 0.2269
+    },
+    "headline model trained on CLEAN data": {
+      "accuracy": 0.5038,
+      "precision_fake": 0.2466,
+      "recall_fake": 0.5107,
+      "f1_fake": 0.3326,
+      "macro_f1": 0.4688,
+      "balanced_acc": 0.5061,
+      "mcc": 0.0105,
+      "roc_auc": 0.509,
+      "pr_auc": 0.2417
+    }
+  }
+}

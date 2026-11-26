@@ -1,0 +1,111 @@
+{
+  "title": "WATCH: Trump Blames Puerto Ricans For Recovery Effort Problems While Giving Himself An A+",
+  "p_fake": 0.9981031333942373,
+  "label": "FAKE",
+  "learner_contributions": {
+    "lr_word": 7.362,
+    "svm_char": 1.613,
+    "cnb_word": -1.995,
+    "hgb_style": 3.829
+  },
+  "fake_evidence": [
+    [
+      "via",
+      0.683
+    ],
+    [
+      "video",
+      0.529
+    ],
+    [
+      "watch",
+      0.382
+    ],
+    [
+      "just",
+      0.355
+    ],
+    [
+      "us",
+      0.185
+    ],
+    [
+      "apparently",
+      0.176
+    ],
+    [
+      "trump",
+      0.142
+    ],
+    [
+      "watch trump",
+      0.141
+    ],
+    [
+      "blames",
+      0.141
+    ],
+    [
+      "here the",
+      0.138
+    ],
+    [
+      "september",
+      0.137
+    ],
+    [
+      "it",
+      0.124
+    ]
+  ],
+  "real_evidence": [
+    [
+      "said",
+      0.223
+    ],
+    [
+      "puerto",
+      0.18
+    ],
+    [
+      "puerto rico",
+      0.151
+    ],
+    [
+      "rico",
+      0.15
+    ],
+    [
+      "island",
+      0.127
+    ],
+    [
+      "an",
+      0.119
+    ],
+    [
+      "think",
+      0.105
+    ],
+    [
+      "reporters",
+      0.102
+    ],
+    [
+      "whether",
+      0.097
+    ],
+    [
+      "questions",
+      0.095
+    ],
+    [
+      "the video",
+      0.091
+    ],
+    [
+      "the island",
+      0.091
+    ]
+  ]
+}
