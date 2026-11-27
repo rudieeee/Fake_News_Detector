@@ -1,5 +1,4 @@
 """Interactive demo:  streamlit run app.py"""
-import json
 import sys
 from pathlib import Path
 
@@ -53,19 +52,12 @@ def load():
     return FakeNewsDetector.load()
 
 
-def read_json(name):
-    p = C.RESULTS / name
-    return json.loads(p.read_text()) if p.exists() else None
-
-
 det = load()
 st.title("📰 LASE-FND — Leakage-Aware Stylometric Ensemble for Fake News Detection")
 st.caption("Trained on the de-duplicated, publisher-signature-free WELFake corpus (62k articles). "
            "Research prototype — a probability, not a verdict on truth.")
 
-tab_pred, tab_res, tab_about = st.tabs(["🔎 Analyse an article", "📊 Experimental results", "ℹ️ About the method"])
-
-with tab_pred:
+with st.container():
     ex = st.selectbox("Load an example", list(EXAMPLES))
     t0, b0 = EXAMPLES[ex]
     title = st.text_input("Headline", value=t0)
@@ -99,21 +91,3 @@ with tab_pred:
                      "typical real": round(ref.loc["real", k], 3), "typical fake": round(ref.loc["fake", k], 3)}
                     for k in FRIENDLY]
             st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
-
-with tab_res:
-    for name, cap in [("leakage_study.png", "Leakage & shortcut study"), ("model_comparison.png", "Model comparison"),
-                      ("confusion_roc.png", "Confusion matrix & ROC"), ("cross_domain.png", "Cross-domain generalisation"),
-                      ("style_importance.png", "Style feature importance"), ("top_terms.png", "Top lexical cues")]:
-        f = C.FIGURES / name
-        if f.exists():
-            st.subheader(cap)
-            st.image(str(f))
-    for md in ("main_results.md", "cross_validation.md", "cross_domain.md"):
-        f = C.RESULTS / md
-        if f.exists():
-            st.subheader(md.replace(".md", "").replace("_", " ").title())
-            st.markdown(f.read_text())
-
-with tab_about:
-    readme = (C.ROOT / "docs" / "NOVELTY.md")
-    st.markdown(readme.read_text() if readme.exists() else "See README.md")
